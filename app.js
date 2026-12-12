@@ -27,7 +27,68 @@ bilder.forEach(bild => {
     `;
 });
 
+// laden RSS Feed
+ladeRSS();
+
 if ("serviceWorker" in navigator) {
 
     navigator.serviceWorker.register("service-worker.js");
 }
+
+const RSS_URL =
+"https://api.rss2json.com/v1/api.json?rss_url=https://www.tagesschau.de/index~rss2.xml";
+
+
+// RSS laden
+async function ladeRSS() {
+
+    try {
+
+        const response = await fetch(RSS_URL);
+
+        const data = await response.json();
+
+        localStorage.setItem(
+            "tagesschau",
+            JSON.stringify(data)
+        );
+
+        zeigeRSS(data);
+
+    }
+    catch(error) {
+
+        const gespeichert =
+            localStorage.getItem("tagesschau");
+
+        if (gespeichert) {
+
+            zeigeRSS(
+                JSON.parse(gespeichert)
+            );
+        }
+    }
+}
+
+
+// RSS anzeigen
+function zeigeRSS(data) {
+
+    const container =
+        document.getElementById("rss");
+
+    container.innerHTML = "";
+
+    data.items.slice(0,10)
+        .forEach(item => {
+
+            container.innerHTML += `
+                <div class="karte">
+                    <h3>${item.title}</h3>
+                    <p>${item.pubDate}</p>
+                </div>
+            `;
+        });
+
+}
+
