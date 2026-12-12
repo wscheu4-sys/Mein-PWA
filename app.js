@@ -41,32 +41,28 @@ const RSS_URL =
 
 // RSS laden
 async function ladeRSS() {
-console.log("ladeRSS gestartet");
+
+    console.log("ladeRSS gestartet");
+
     try {
 
         const response = await fetch(RSS_URL);
 
+        console.log("Response erhalten");
+
         const data = await response.json();
 
-        localStorage.setItem(
-            "tagesschau",
-            JSON.stringify(data)
-        );
+        console.log("JSON erhalten");
+
+        console.log(data);
 
         zeigeRSS(data);
 
     }
     catch(error) {
 
-        const gespeichert =
-            localStorage.getItem("tagesschau");
+        console.error("FEHLER:", error);
 
-        if (gespeichert) {
-
-            zeigeRSS(
-                JSON.parse(gespeichert)
-            );
-        }
     }
 }
 
