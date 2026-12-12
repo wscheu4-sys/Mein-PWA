@@ -41,7 +41,7 @@ const RSS_URL =
 
 // RSS laden
 async function ladeRSS() {
-
+console.log("ladeRSS gestartet");
     try {
 
         const response = await fetch(RSS_URL);
@@ -73,7 +73,7 @@ async function ladeRSS() {
 
 // RSS anzeigen
 function zeigeRSS(data) {
-
+console.log("zeigeRSS", data);
     const container =
         document.getElementById("rss");
 
