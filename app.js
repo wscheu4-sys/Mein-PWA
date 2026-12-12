@@ -3,14 +3,14 @@ const bilder = [
 {
     titel: "Frieda ganz neugierig",
     text: "Frieda ist neugierig",
-    bild: "bilder/IMG-20261210-WA0003.jpg"
+    bild: "Bilder/IMG-20261210-WA0003.jpg"
 },
 
 
 {
     titel: "Frieda beim schlafen",
     text: "Frieda schläft entspannt.",
-    bild: "bilder/IMG-20261210-WA0001.jpg"
+    bild: "Bilder/IMG-20261210-WA0001.jpg"
 }
 
 ];
