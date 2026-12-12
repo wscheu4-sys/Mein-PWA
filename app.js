@@ -1,7 +1,7 @@
 const bilder = [
 
 {
-    titel: "Frieda ganz neugierig",
+    titel: "Frieda ganz entspannt",
     text: "Frieda ist neugierig",
     bild: "Bilder/IMG-20261210-WA0003.jpg"
 },
