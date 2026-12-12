@@ -4,9 +4,10 @@ const FILES_TO_CACHE = [
     "./",
     "./index.html",
     "./style.css",
+    "./favico.ico",
     "./app.js",
-    "./bilder/IMG-20261210-WA0001.jpg",
-    "./bilder/IMG-20261210-WA0003.jpg"
+    "./Bilder/IMG-20261210-WA0001.jpg",
+    "./Bilder/IMG-20261210-WA0003.jpg"
 ];
 
 // Dateien beim Installieren speichern online
