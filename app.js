@@ -8,9 +8,9 @@ const bilder = [
 
 
 {
-    titel: "Bilder eines schrecklichen Krieges",
-    text: "Feuer in Kiew",
-    bild: "Bilder/Bild2"
+    titel: "",
+    text: "Zerstörung in Kiew",
+    bild: "Bilder/Bild2.jpg"
 }
 
 ];
