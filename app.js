@@ -1,16 +1,16 @@
 const bilder = [
 
 {
-    titel: "Frieda ganz entspannt",
-    text: "Frieda ist neugierig",
-    bild: "Bilder/IMG-20261210-WA0003.jpg"
+    titel: "Bilder eines schrecklichen Krieges",
+    text: "Mariupol",
+    bild: "Bilder/Bild1.jpg"
 },
 
 
 {
-    titel: "Frieda beim schlafen",
-    text: "Frieda schläft entspannt.",
-    bild: "Bilder/IMG-20261210-WA0001.jpg"
+    titel: "Bilder eines schrecklichen Krieges",
+    text: "Feuer in Kiew",
+    bild: "Bilder/Bild2"
 }
 
 ];
